@@ -1,0 +1,14 @@
+# data and outputs
+data/
+ref/
+results/
+logs/
+slurm-*.out
+*.rds
+
+# R / Python
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
